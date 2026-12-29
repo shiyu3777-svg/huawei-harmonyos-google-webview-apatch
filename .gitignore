@@ -1,0 +1,12 @@
+*.apk
+*.apks
+*.aab
+*.jks
+*.keystore
+*.pem
+*.key
+*.log
+*.zip
+.env
+local.properties
+system/

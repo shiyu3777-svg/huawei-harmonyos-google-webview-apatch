@@ -1,0 +1,6 @@
+id=google_webview_system
+name=Google WebView for Huawei HarmonyOS
+version=v1.0.0
+versionCode=1
+author=WebView integration contributors
+description=Systemless Google WebView via APatch and Magic Mount-rs. Local APK only.
