@@ -1,9 +1,13 @@
-# Huawei HarmonyOS · Google WebView systemless integration
+# Huawei HarmonyOS X (Twitter) Login Cloudflare Verification Loop Fix
 **APatch + Magic Mount-rs | 华为鸿蒙 Google WebView 系统级挂载**
 
 [English](#english) · [v1.0.0 ZIP & SHA-256](https://github.com/shiyu3777-svg/huawei-harmonyos-google-webview-apatch/releases/tag/v1.0.0) · [MIT](LICENSE)
 
+[中文故障排查](docs/troubleshooting.zh-CN.md) · [English troubleshooting guide](docs/troubleshooting.en.md)
+
 ## 中文
+
+**华为平板上出现「推特无限人机验证」或「鸿蒙 X 登录一直转圈」？** 如果通过 Cloudflare 验证后又回到同一页面，先按[故障排查指南](docs/troubleshooting.zh-CN.md)对比浏览器和 X 应用的登录情况，再判断是否需要切换 WebView。
 
 在一台 MatePad 11 上，X（Twitter）登录页面反复出现 Cloudflare 验证。将 Google Android System WebView 挂载为系统应用并通过系统原生命令切换后，用户成功登录。此方法不跳过网站验证，不修改签名校验，不关闭 SELinux，也不删除华为 WebView。
 
@@ -27,6 +31,8 @@
 执行 E，确认当前已是华为后才执行 F。重启并用 C 复查，再从 APatch 移除已禁用模块并重启。Play 安装的应用另行管理。若无法启动，在可解密数据的恢复环境以 root 执行 G，或用 APatch 的模块禁用功能救援。恢复启动后选回华为。更新前建议先回滚，确认新版本兼容后再重新安装。不要长期使用过期内核。
 
 ## English
+
+**Stuck on “Verify you are human” or a spinning X login screen on a Huawei MatePad?** Compare browser and app sign-in using the [troubleshooting guide](docs/troubleshooting.en.md) before changing the WebView provider.
 
 On the tablet above, X (Twitter) sign-in repeatedly returned to a Cloudflare challenge. Mounting Google WebView as a system app and selecting it through Android's WebView service restored sign-in. The manual setup survived reboot. This does not bypass challenges, patch signature checks, disable SELinux or remove Huawei WebView.
 
